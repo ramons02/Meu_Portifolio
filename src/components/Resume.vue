@@ -105,8 +105,8 @@ async function downloadPdf() {
             FisioClinic
             <span class="text-[10px] font-bold bg-slate-200 px-1.5 py-0.5 rounded text-slate-600">PROJETO PESSOAL</span>
           </h4>
-          <p class="text-[13px] text-slate-700 mt-1 leading-normal">Sistema completo de gestão para clínicas de fisioterapia: pacientes, planos, agenda, evolução clínica e faturamento com dashboard financeiro. 10 entidades e 14 regras de negócio modeladas. Autenticação JWT + BCrypt com RBAC (3 perfis). 74 tarefas concluídas em 6 fases.</p>
-          <p class="text-xs text-indigo-600 font-medium mt-1">Tech Stack: Java 21, Spring Boot 3.3, React, PostgreSQL</p>
+          <p class="text-[13px] text-slate-700 mt-1 leading-normal">Plataforma SaaS multi-tenant para clínicas de fisioterapia: pacientes, agenda, evolução clínica, prontuário e faturamento com dashboard financeiro. Dados isolados por clínica com Row-Level Security no PostgreSQL; JWT em cookie HttpOnly + CSRF, RBAC (4 perfis) e criptografia de dados pessoais (LGPD). 36 especificações entregues, cobertura mínima de 90% exigida no pipeline e deploy em VPS com CI/CD no GitLab.</p>
+          <p class="text-xs text-indigo-600 font-medium mt-1">Tech Stack: Java 25, Spring Boot 4.1, React 19, PostgreSQL, Docker, GitLab CI</p>
         </div>
       </section>
 

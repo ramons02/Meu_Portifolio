@@ -7,9 +7,9 @@ const projects = ref<Project[]>([
   {
     id: 1,
     title: 'FisioClinic',
-    description: 'Sistema completo de gestão para clínicas de fisioterapia e pilates: cadastro de pacientes e profissionais, planos mensais, agenda de sessões, evolução clínica, faturamento e dashboard financeiro. Arquitetura com 10 entidades e 14 regras de negócio documentadas. Autenticação JWT + BCrypt com controle de acesso por perfil (RBAC — Admin, Recepcionista, Fisioterapeuta). 74 tarefas concluídas ao longo de 6 fases de implementação.',
+    description: 'Plataforma SaaS multi-tenant para clínicas de fisioterapia e pilates: pacientes, planos, agenda, evolução clínica com anamnese e anexos de prontuário, faturamento e dashboard financeiro. Cada clínica tem endereço e identidade visual próprios, com dados isolados por Row-Level Security no PostgreSQL. Segurança em camadas: JWT em cookie HttpOnly com CSRF, RBAC com 4 perfis, criptografia de dados pessoais e máscara LGPD. 36 especificações entregues, cobertura mínima de 90% no back-end exigida pelo pipeline e deploy em VPS própria com CI/CD no GitLab, HTTPS via Caddy e backup cifrado.',
     imageUrl: '/fisioclinic.png',
-    technologies: ['Java 21', 'Spring Boot 3.3', 'React', 'PostgreSQL'],
+    technologies: ['Java 25', 'Spring Boot 4.1', 'React 19', 'PostgreSQL', 'Docker', 'GitLab CI'],
     githubUrl: 'https://github.com/ramons02/Clinica_fisio.back',
     demoUrl: 'https://fisioapp-nu.vercel.app/'
   }
